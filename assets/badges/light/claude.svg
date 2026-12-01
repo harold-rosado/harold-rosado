@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84.8" height="31" viewBox="0 0 84.8 31" role="img" aria-label="Claude">
+  <title>Claude</title>
+  <rect x="0.5" y="0.5" width="83.8" height="30" rx="15.0" fill="#ECFDFF" stroke="#0B8299" stroke-opacity="0.35"/>
+  <circle cx="15" cy="15.5" r="3" fill="#12876D"/>
+  <text x="26" y="20.1" fill="#0F687C" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" textLength="46.8" lengthAdjust="spacingAndGlyphs">Claude</text>
+</svg>
